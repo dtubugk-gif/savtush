@@ -93,7 +93,7 @@
     mount: function () {
       return '<div class="lobby"><div class="wall"></div><div class="gran">' + Art.savta('front', 'happy') + '</div>' +
         '<h1>בלגן<small>אצל סבתא</small></h1><p class="how">סורקים את הברקוד עם מצלמת הטלפון, או נכנסים לכתובת ומקלידים את הקוד. אפשר מכל מקום!</p>' +
-        '<div class="qr card"><div id="qr"></div><p>או נכנסים ל־<bdi id="url"></bdi> עם הקוד</p><b id="code"></b></div>' +
+        '<div class="qr card"><div id="qr"></div><p><bdi id="url"></bdi></p><b id="code"></b></div>' +
         '<div class="table"><div class="cloth"></div><div class="empty"><b>הכיסאות עוד ריקים. מי ראשון?</b></div><div class="seats"></div></div></div>';
     },
     update: function () {
@@ -104,6 +104,7 @@
         for (var r = 0; r < n; r++) for (var k = 0; k < n; k++) if (c.isDark(r, k)) d += 'M' + k + ' ' + r + 'h1v1h-1z';
         $('qr').innerHTML = '<svg viewBox="0 0 ' + n + ' ' + n + '" shape-rendering="crispEdges"><path d="' + d + '" fill="#2b1b3d"/></svg>';
         $('url').textContent = home.replace(/^https?:\/\//, '').replace(/\/$/, ''); $('code').textContent = v.code;
+        $('url').style.fontSize = Math.min(36, Math.floor(920 / $('url').textContent.length)) + 'px';
       }
       var seats = q('.seats'), ids = v.players.map(function (p) { return p.id; });
       seats.classList.toggle('n8', ids.length > 8); q('.empty').style.display = ids.length ? 'none' : '';
