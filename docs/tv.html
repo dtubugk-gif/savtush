@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>בלגן אצל סבתא</title>
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="fonts/karantina-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/rubik-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="tv.css">
+</head>
+<body>
+<div id="stage">
+  <div id="scene"></div>
+  <header id="bar"><b id="barName"></b><span id="barStep"></span><span id="barCode"></span><span id="clock"></span></header>
+  <canvas id="bits" width="1920" height="1080"></canvas>
+  <div id="pause"><b>הפסקה</b><span>אף אחד לא זז. ממשיכים מהטלפון של המארח</span></div>
+  <div id="lost"></div>
+  <div id="start"><div id="startArt"></div><h1>בלגן אצל סבתא</h1><p>משחק מסיבה לכל המשפחה. הטלוויזיה היא הלוח, והטלפונים הם השלטים</p><button id="startBtn">פותחים שולחן</button><a id="joinLink" href="./?join">יש לכם קוד? מצטרפים מהמסך הזה</a></div>
+</div>
+<button id="snd" aria-label="השתקת צלילים"></button>
+<script src="meta.js"></script>
+<script src="chars.js"></script>
+<script src="audio.js"></script>
+<script src="qrcode.js"></script>
+<script src="net.js"></script>
+<script src="room.js"></script>
+<script src="tv.js"></script>
+</body>
+</html>

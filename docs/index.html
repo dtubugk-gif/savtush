@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover,interactive-widget=resizes-content">
+<meta name="theme-color" content="#1f5f7a">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>בלגן אצל סבתא</title>
+<script>
+// One link for everybody: a computer or a TV becomes the big screen, a phone becomes a controller.
+if (!/^#\d{5}$/.test(location.hash) && !/[?&]join/.test(location.search) && !navigator.maxTouchPoints && Math.min(screen.width, screen.height) >= 500 && innerWidth >= 700) location.replace('tv' + location.search);
+</script>
+<meta name="description" content="משחק מסיבה לכל המשפחה. הטלוויזיה היא הלוח, והטלפונים הם השלטים. בלי להתקין כלום.">
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="fonts/rubik-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="phone.css">
+</head>
+<body>
+<header id="top"><div id="meCh"></div><div id="meTxt"><b id="meName"></b><span id="mePts"></span></div><span id="left"></span><button id="menuBtn" aria-label="תפריט המארח"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"/></svg></button></header>
+<main id="main"></main>
+<div id="cover"></div>
+<div id="sheetBg"></div>
+<section id="sheet" aria-label="תפריט המארח"></section>
+<script src="meta.js"></script>
+<script src="chars.js"></script>
+<script src="net.js"></script>
+<script src="phone.js"></script>
+</body>
+</html>
